@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+
+<body>
+
+    <div class="login-box">
+
+        <h1>Login</h1>
+
+        <!-- USERNAME -->
+        <input type="text" id="username" placeholder="Username or Email">
+
+        <br><br>
+
+        <!-- PASSWORD -->
+        <input type="password" id="password" placeholder="Password">
+
+        <br><br>
+
+        <!-- LOGIN BUTTON -->
+        <button onclick="login()">Login</button>
+
+        <br><br>
+
+        <!-- FORGOT PASSWORD -->
+        <a href="forgot.html">Forgot Password?</a>
+
+        <br><br>
+
+        <p>OR</p>
+
+        <!-- OTHER LOGIN OPTIONS -->
+        <button onclick="loginWithPhone()">
+            Login with Phone Number
+        </button>
+
+        <br><br>
+
+        <button onclick="loginWithGoogle()">
+            Login with Google
+        </button>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

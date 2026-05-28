@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+    
+
+
+    <title>Logout - CFC Motors</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="logout-box">
+
+        <h1>Logged Out Successfully</h1>
+
+        <p>
+            Thank you for visiting CFC Motors.
+        </p>
+
+        <p>
+            Your account has been securely logged out.
+        </p>
+
+        <br>
+
+        <a href="index.html">
+            <button>
+                Return to Home
+            </button>
+        </a>
+
+        <br><br>
+
+        <a href="login.html" class="login-link">
+            Login Again
+        </a>
+
+    </div>
+
+    <script>
+
+        // Remove saved login data
+        localStorage.removeItem("authToken");
+
+        // Optional: clear all storage
+        // localStorage.clear();
+
+    </script>
+
+</body>
+
+</html>

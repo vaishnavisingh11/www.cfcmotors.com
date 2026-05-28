@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ChaudharyFirst Choice Motors</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- FONT AWESOME -->
+  <link rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+ 
+
+  <!-- NAVBAR -->
+  <nav>
+    <div class="logo">
+   <img src="images/logo.jpeg.jpeg" alt="Logo">
+</div>
+    <ul>
+
+  <li>
+    <a href="index.html">Home</a>
+  </li>
+
+  <li>
+    <a href="cars.html">Cars</a>
+  </li>
+
+  <li>
+    <a href="services.html">Services</a>
+  </li>
+
+<li>
+    <a href="contact.html">Contact</a>
+  </li>
+
+</ul>
+
+    <div class="signup-login">
+      <button onclick="window.location.href='signup.html'">Signup</button>
+      <button onclick="window.location.href='login.html'">login</button>
+      
+    </div>
+
+  </nav>
+
+  <!-- HERO SECTION -->
+
+  <section class="hero">
+
+    <div class="hero-text">
+
+      <h2>Drive Your Dream Car</h2>
+
+      <p>
+        Premium Quality Used Cars
+        at Best Price.
+      </p>
+
+      <button class="explore-btn" onclick="window.location.href='cars.html'">
+    Explore
+</button>
+
+    </div>
+
+    <div class="hero-image">
+
+      <img src="images/car.jpeg.jpeg" alt="car">
+
+    </div>
+
+  </section>
+
+  <!-- SERVICES -->
+
+  <section class="services">
+
+    <div class="card">
+      <i class="fa-solid fa-car"></i>
+      <h3>Buy Cars</h3>
+    </div>
+
+    <div class="card">
+      <i class="fa-solid fa-money-bill"></i>
+      <h3>Finance</h3>
+    </div>
+
+    <div class="card">
+      <i class="fa-solid fa-repeat"></i>
+      <h3>Exchange</h3>
+    </div>
+
+    <div class="card">
+      <i class="fa-solid fa-shield"></i>
+      <h3>Verified Cars</h3>
+    </div>
+    
+  </section>
+
+
+
+    <!-- TOP BAR -->
+    <div class="topbar">
+
+        <h2 class="logo">Chaudhary First Choice Motors</h2>
+
+       <!-- Three Dot Menu Button -->
+<div class="menu-container">
+    <button class="menu-btn" onclick="toggleSidebar()">⋮</button>
+</div>
+
+<!-- Sidebar -->
+<div id="sidebar" class="sidebar">
+
+    <div class="sidebar-header">
+        <h2>Menu</h2>
+        <span class="close-btn" onclick="toggleSidebar()">✕</span>
+    </div>
+
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="saved.html">Saved Cars</a></li>
+      <li><a href="viewed.html">Viewed Cars</a></li>
+      <li><a href="compare.html">Compare Cars</a></li>
+      <li><a href="cart.html">Cart</a></li>
+      <li><a href="#" onclick="toggleTheme()">Dark Mode/Light Mode</a></li>
+      <li><a href="about.html">About App</a></li>
+      <li><a href="contact.html">Contact Us</a></li>
+      <li><a href="help.html">Help & Support</a></li>
+      <li><a href="logout.html">Logout</a></li>
+      <p>MADE WITH ❤️ IN INDIA</p>
+    </ul>
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
